@@ -1,0 +1,10 @@
+# Folder data aanjutawan tiket — JANGAN izinkan akses web langsung.
+# Berisi orders.json (semua pesanan) dan config.php (hash PIN admin).
+# Hanya boleh dibaca/ditulis lewat PHP (api/order.php, api/admin.php, admin.php).
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Deny from all
+</IfModule>
+Options -Indexes
