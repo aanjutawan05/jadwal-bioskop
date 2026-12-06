@@ -1,0 +1,158 @@
+/* aanjutawan tiket — static build, TIX ID style navy + blue */
+[hidden]{display:none !important}
+:root{
+  --navy:#0a1e46; --navy-2:#0d2a5e; --blue:#1b7ae0; --blue-dark:#125fb8;
+  --ink:#12203a; --muted:#66748c; --line:#e2e8f2; --bg:#f2f5fa; --card:#fff;
+  --green:#1e9e62; --red:#d33; --amber:#b7791f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:96px}
+a{color:var(--blue)}
+button{font-family:inherit;cursor:pointer}
+img{display:block;max-width:100%}
+
+/* Header */
+.topbar{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;position:sticky;top:0;z-index:40;box-shadow:0 2px 10px rgba(10,30,70,.35)}
+.topbar-inner{max-width:960px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{font-size:26px}
+.brand strong{display:block;font-size:18px;line-height:1.1}
+.brand small{color:#bcd6ff;font-size:12px}
+.top-actions{display:flex;gap:8px;align-items:center}
+.loc-btn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:8px 12px;font-size:14px}
+.ghost-btn{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:8px 12px;font-size:14px}
+.badge{background:var(--blue);border-radius:999px;padding:1px 7px;font-size:12px;margin-left:2px}
+.city-picker{max-width:960px;margin:0 auto;padding:0 16px 14px}
+.city-picker label{display:block;font-size:13px;margin-bottom:6px;color:#bcd6ff}
+.city-picker select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);font-size:15px}
+.city-picker .hint{font-size:12px;color:#bcd6ff;margin:8px 0 0}
+.city-picker .hint a{color:#fff}
+
+main{max-width:960px;margin:0 auto;padding:0 16px}
+h2{font-size:18px;margin:0}
+
+/* Chain tabs */
+.chain-tabs{display:flex;gap:8px;margin:16px 0 10px}
+.chain-tab{flex:1;padding:11px 8px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:600;color:var(--ink)}
+.chain-tab.active{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* Cinema chips */
+.cinema-bar{margin-bottom:6px}
+.cinema-scroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.cinema-scroll::-webkit-scrollbar{display:none}
+.cinema-chip{flex:0 0 auto;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:14px}
+.cinema-chip.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
+.cinema-chip .chain-tag{font-size:11px;font-weight:800;opacity:.75;margin-right:4px}
+.cinema-note{font-size:13px;color:var(--muted);background:#fff8e1;border:1px solid #f2d98c;border-radius:10px;padding:10px 12px}
+
+/* Date strip */
+.date-strip{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 14px;scrollbar-width:none}
+.date-strip::-webkit-scrollbar{display:none}
+.date-btn{flex:0 0 62px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 0;text-align:center}
+.date-btn .dow{display:block;font-size:11px;color:var(--muted);text-transform:uppercase}
+.date-btn .day{display:block;font-size:19px;font-weight:800;line-height:1.2}
+.date-btn .mon{display:block;font-size:11px;color:var(--muted)}
+.date-btn.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.date-btn.active .dow,.date-btn.active .mon{color:#bcd6ff}
+
+/* Now Showing rail */
+.rail-section{margin-top:4px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.section-head input[type=search]{flex:1;max-width:260px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.poster-card{flex:0 0 132px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:left;padding:0}
+.poster-card img{width:100%;aspect-ratio:2/3;object-fit:cover;background:#dbe4f0}
+.poster-card .p-title{font-size:13px;font-weight:700;line-height:1.25;padding:8px 9px 2px;min-height:40px}
+.poster-card .p-meta{font-size:12px;color:var(--muted);padding:0 9px 9px}
+.source-note{font-size:12px;color:var(--muted);margin:6px 0 0}
+
+/* Schedule */
+.schedule-section{margin-top:22px}
+.schedule-section h2{margin-bottom:4px}
+.sched-film{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
+.sched-film h3{margin:0 0 4px;font-size:16px}
+.sched-film .s-meta{font-size:13px;color:var(--muted);margin:0 0 10px}
+.fmt{font-size:12px;font-weight:800;color:var(--blue-dark);letter-spacing:.02em;margin:10px 0 6px}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.time-btn{padding:9px 13px;border-radius:10px;border:1px solid var(--blue);background:#eaf3ff;color:var(--blue-dark);font-weight:700;font-size:14px}
+.time-btn small{display:block;font-size:11px;font-weight:500}
+.empty-box{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px;margin-top:12px;font-size:14px;color:var(--muted);line-height:1.5}
+
+/* Film detail */
+.film-detail{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:22px}
+.film-detail .fd-top{display:flex;gap:14px}
+.film-detail img{width:120px;border-radius:12px;flex:0 0 auto}
+.film-detail h3{margin:0 0 6px;font-size:19px}
+.film-detail p{font-size:14px;line-height:1.55;margin:6px 0}
+.film-detail .fd-meta{font-size:13px;color:var(--muted)}
+
+/* Real seat panel */
+.real-panel{border:2px solid var(--blue);border-radius:14px;padding:14px;margin-top:14px;background:#f0f7ff}
+.real-panel h4{margin:0 0 4px;font-size:15px;color:var(--navy)}
+.real-panel p{font-size:13px;margin:4px 0;line-height:1.5}
+.real-panel .big{font-size:22px;font-weight:800;color:var(--navy)}
+.real-panel .taken-list{font-weight:700}
+.tix-btn{display:inline-block;margin-top:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:10px;font-size:14px}
+.real-note{font-size:13px;color:var(--amber);background:#fff8e1;border:1px solid #f2d98c;border-radius:10px;padding:10px 12px;margin-top:12px}
+
+/* Booking sheet */
+.overlay{position:fixed;inset:0;background:rgba(8,20,45,.6);z-index:60;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:88vh;overflow-y:auto;border-radius:20px 20px 0 0;padding:20px 18px 110px;position:relative}
+.sheet-close{position:absolute;top:12px;right:12px;border:1px solid var(--line);background:#fff;border-radius:50%;width:34px;height:34px;font-size:15px}
+.sheet h3{margin:4px 0 2px;font-size:19px}
+.sheet .sub{font-size:13px;color:var(--muted);margin:0 0 14px;line-height:1.5}
+.steps{display:flex;gap:6px;margin:0 0 16px}
+.step{flex:1;text-align:center;font-size:11px;color:var(--muted);border-top:3px solid var(--line);padding-top:6px}
+.step.on{color:var(--blue-dark);border-color:var(--blue);font-weight:700}
+.seat-screen{text-align:center;font-size:12px;color:var(--muted);letter-spacing:.25em;margin:6px 0 12px}
+.seat-screen::after{content:"";display:block;height:5px;background:linear-gradient(90deg,transparent,#9db6d6,transparent);border-radius:4px;margin-top:6px}
+.seat-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;max-width:420px;margin:0 auto}
+.seat{aspect-ratio:1;border-radius:8px;border:1px solid #c4d2e8;background:#eef3fb;font-size:12px;font-weight:700;color:var(--navy)}
+.seat.selected{background:var(--blue);border-color:var(--blue);color:#fff}
+.seat.taken{background:#d7dee9;border-color:#c3ccd9;color:#8b98ad;text-decoration:line-through;cursor:not-allowed}
+.seat.real-taken{background:#fde8e8;border-color:#f0b4b4;color:#a33;cursor:not-allowed}
+.legend{display:flex;gap:14px;justify-content:center;font-size:12px;color:var(--muted);margin:12px 0 4px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.lg-free{background:#eef3fb;border:1px solid #c4d2e8}
+.lg-sel{background:var(--blue)}
+.lg-taken{background:#d7dee9}
+.lg-real{background:#fde8e8;border:1px solid #f0b4b4}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.field input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:15px}
+.price-box{background:#f6f8fc;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.7;margin:12px 0}
+.price-box .total{font-size:17px;font-weight:800}
+.price-box .disc{color:var(--green);font-weight:700}
+.summary-box{background:#f6f8fc;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;line-height:1.7}
+.summary-box .code{font-size:20px;font-weight:800;letter-spacing:.08em;color:var(--navy)}
+.wa-btn{display:block;text-align:center;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:14px;border-radius:12px;margin-top:14px;font-size:15px}
+.copy-btn{display:block;width:100%;background:var(--navy);color:#fff;border:none;font-weight:700;padding:14px;border-radius:12px;margin-top:10px;font-size:15px}
+.eticket{border:2px dashed var(--blue);border-radius:14px;padding:16px;text-align:center;margin-top:14px}
+.eticket .code{font-size:24px;font-weight:800;letter-spacing:.1em;color:var(--navy)}
+.eticket p{margin:6px 0;font-size:14px}
+.sheet .nav-row{display:flex;gap:10px;margin-top:16px}
+.btn{flex:1;padding:14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:700}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+
+/* My tickets */
+.my-tickets{margin-top:22px}
+.order-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;font-size:14px;line-height:1.6}
+.order-card .code{font-weight:800;color:var(--navy)}
+.order-card button{margin-top:8px;border:1px solid #f0b4b4;background:#fff;color:var(--red);border-radius:8px;padding:8px 12px;font-weight:700}
+
+/* Floating CTA bar — floats above bottom edge, 56px button */
+.cta-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(10,30,70,.15);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px}
+.cta-info{flex:1;min-width:0}
+.cta-info span{display:block}
+.cta-info #ctaSeats{font-size:12px;color:var(--muted)}
+.cta-info #ctaTotal{font-size:16px;font-weight:800}
+.cta-btn{height:56px;min-width:170px;padding:0 22px;border:none;border-radius:14px;background:var(--blue);color:#fff;font-size:16px;font-weight:800;box-shadow:0 4px 12px rgba(27,122,224,.4)}
+
+.site-footer{margin:28px 0 8px;font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:14px}
+@media (min-width:640px){
+  .poster-card{flex-basis:150px}
+  .sheet{border-radius:20px;margin-bottom:24px}
+}

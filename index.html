@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>aanjutawan tiket — Pesan Tiket Bioskop CGV &amp; Cinema XXI</title>
+<meta name="description" content="Pesan tiket bioskop CGV dan Cinema XXI di seluruh Indonesia. Jadwal dari jadwalnonton.com.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark">🎬</span>
+      <div>
+        <strong>aanjutawan tiket</strong>
+        <small>CGV &amp; Cinema XXI</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="cityBtn" class="loc-btn" type="button">📍 <span id="cityName">Padang</span> ▾</button>
+      <button id="myTicketsBtn" class="ghost-btn" type="button">🎟️ Tiket Saya <span id="orderCount" class="badge">0</span></button>
+    </div>
+  </div>
+  <div id="cityPicker" class="city-picker" hidden>
+    <label for="citySelect">Pilih kota</label>
+    <select id="citySelect"></select>
+    <p class="hint">Versi statis ini memuat jadwal nyata tanggal 6 Des 2026 untuk kota Padang. Kota lain: jadwal terbaru ada di <a href="https://jadwalnonton.com" target="_blank" rel="noopener">jadwalnonton.com</a>.</p>
+  </div>
+</header>
+
+<main>
+  <nav class="chain-tabs" aria-label="Pilih jaringan bioskop">
+    <button type="button" data-chain="ALL" class="chain-tab active">Semua</button>
+    <button type="button" data-chain="CGV" class="chain-tab">CGV</button>
+    <button type="button" data-chain="XXI" class="chain-tab">Cinema XXI</button>
+  </nav>
+
+  <section class="cinema-bar">
+    <div class="cinema-scroll" id="cinemaChips"></div>
+    <p id="cinemaNote" class="cinema-note" hidden></p>
+  </section>
+
+  <section class="date-strip" id="dateStrip" aria-label="Pilih tanggal"></section>
+
+  <section class="rail-section">
+    <div class="section-head">
+      <h2>Now Showing</h2>
+      <input id="filmSearch" type="search" placeholder="Cari film…" aria-label="Cari film">
+    </div>
+    <div class="rail" id="filmRail"></div>
+    <p class="source-note">Katalog film sedang tayang di Indonesia — sumber: TMDB, diambil 6 Des 2026.</p>
+  </section>
+
+  <section class="schedule-section">
+    <h2 id="scheduleTitle">Jadwal</h2>
+    <p class="source-note" id="scheduleSource"></p>
+    <div id="scheduleList"></div>
+  </section>
+
+  <section id="filmDetail" class="film-detail" hidden></section>
+
+  <section id="myTickets" class="my-tickets" hidden>
+    <h2>Tiket Saya</h2>
+    <div id="orderList"></div>
+  </section>
+
+  <footer class="site-footer">
+    <p><strong>aanjutawan tiket</strong> — pesan tiket bioskop CGV &amp; Cinema XXI.</p>
+    <p>Jadwal: <a href="https://jadwalnonton.com" target="_blank" rel="noopener">jadwalnonton.com</a> (diambil 6 Des 2026, 09:26 WIB). Harga dan jam tayang dapat berubah — cek ulang di loket / situs resmi sebelum berangkat.</p>
+    <p>Poster film: TMDB. Tidak perlu login untuk memesan. Versi statis 1.0 — pesanan tersimpan di browser Anda (localStorage).</p>
+  </footer>
+</main>
+
+<!-- Booking sheet -->
+<div id="bookingOverlay" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Pemesanan tiket">
+    <button id="closeSheet" class="sheet-close" type="button" aria-label="Tutup">✕</button>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<!-- Floating Lanjut bar -->
+<div id="ctaBar" class="cta-bar" hidden>
+  <div class="cta-info">
+    <span id="ctaSeats">0 kursi</span>
+    <span id="ctaTotal">Rp0</span>
+  </div>
+  <button id="ctaBtn" class="cta-btn" type="button">Lanjut · <span id="ctaPrice">Rp0</span></button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

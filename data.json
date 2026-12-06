@@ -1,0 +1,823 @@
+{
+  "cinemas": [
+    {
+      "address": "Jl. Ps. Baru No.2, Kp. Jao, Kota Padang, Sumatera Barat",
+      "chain": "CGV",
+      "city": "Padang",
+      "id": "cgv-raya-padang",
+      "name": "CGV Raya Padang",
+      "note": "CGV di Padang adalah CGV Raya Padang — bukan Transmart Padang. Transmart Padang adalah bioskop XXI.",
+      "phone": "(0751) 33797"
+    },
+    {
+      "address": "Basko City Mall Lt.2 Unit 2F-12, Jl. By Pass No.KM. 9, Kota Padang, Sumatera Barat 25171",
+      "chain": "XXI",
+      "city": "Padang",
+      "id": "basko-city-mall-xxi",
+      "name": "Basko City Mall XXI",
+      "note": "Memiliki studio The Premiere.",
+      "phone": ""
+    },
+    {
+      "address": "Plaza Andalas Lantai 4, Jln. Pemuda Olo No.1, Padang",
+      "chain": "XXI",
+      "city": "Padang",
+      "id": "plaza-andalas-xxi",
+      "name": "Plaza Andalas XXI",
+      "note": "",
+      "phone": "(0751) 8952484"
+    },
+    {
+      "address": "Mall Transmart Lt.3, Jln. Khatib Sulaiman No.85, Ulak Karang Selatan, Padang Utara, Kota Padang 25173",
+      "chain": "XXI",
+      "city": "Padang",
+      "id": "transmart-padang-xxi",
+      "name": "Transmart Padang XXI",
+      "note": "Transmart Padang adalah XXI, bukan CGV.",
+      "phone": "(0751) 8971127"
+    }
+  ],
+  "cities": [
+    "Padang",
+    "Jakarta",
+    "Bandung",
+    "Surabaya",
+    "Medan",
+    "Semarang",
+    "Yogyakarta",
+    "Makassar",
+    "Denpasar",
+    "Palembang",
+    "Pekanbaru",
+    "Balikpapan",
+    "Batam",
+    "Bogor",
+    "Bekasi",
+    "Tangerang",
+    "Malang",
+    "Solo",
+    "Bandar Lampung",
+    "Pontianak",
+    "Manado"
+  ],
+  "dateStrip": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "films": [
+    {
+      "ageRating": "13+",
+      "cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
+      "director": "Francis Lawrence",
+      "durationMin": 159,
+      "genre": "Cerita Fiksi",
+      "id": "tmdb-1300968",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "rating": 7.6,
+      "releaseDate": "2026-11-18",
+      "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "title": "The Hunger Games: Sunrise on the Reaping"
+    },
+    {
+      "ageRating": "17+",
+      "cast": "David Harbour, Kristen Bell, Daniela Melchior",
+      "director": "Tommy Wirkola",
+      "durationMin": 110,
+      "genre": "Aksi",
+      "id": "tmdb-1078446",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "rating": 7.1,
+      "releaseDate": "2026-12-02",
+      "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he'll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "title": "Violent Night 2"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "Ben Stiller, Robert De Niro, Ariana Grande",
+      "director": "John Hamburg",
+      "durationMin": 105,
+      "genre": "Komedi",
+      "id": "tmdb-1400336",
+      "poster": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+      "rating": 7.1,
+      "releaseDate": "2026-11-27",
+      "synopsis": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "title": "Focker In-Law"
+    },
+    {
+      "ageRating": "",
+      "cast": "Ranbir Kapoor, Yash, Sai Pallavi",
+      "director": "Nitesh Tiwari",
+      "durationMin": 193,
+      "genre": "Aksi",
+      "id": "tmdb-656908",
+      "poster": "https://image.tmdb.org/t/p/w500/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg",
+      "rating": 7.5,
+      "releaseDate": "2026-11-06",
+      "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "title": "Ramayana: Rise of a Legend"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley",
+      "director": "Ti West",
+      "durationMin": 115,
+      "genre": "Fantasi",
+      "id": "tmdb-1567605",
+      "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+      "rating": 7.5,
+      "releaseDate": "2026-11-13",
+      "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "title": "Ebenezer"
+    },
+    {
+      "ageRating": "17+",
+      "cast": "Olivia Colman, Alexander Skarsgård, Peter Dinklage",
+      "director": "Eleanor Wilson",
+      "durationMin": 105,
+      "genre": "Percintaan",
+      "id": "tmdb-1195803",
+      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "rating": 7.6,
+      "releaseDate": "2026-12-02",
+      "synopsis": "In the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "title": "Wicker"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "神木隆之介, 浜辺美波, 吉岡秀隆",
+      "director": "Takashi Yamazaki",
+      "durationMin": 135,
+      "genre": "Cerita Fiksi",
+      "id": "tmdb-1381071",
+      "poster": "https://image.tmdb.org/t/p/w500/jAnvCNteeMqvgG3moyBF20fIdn1.jpg",
+      "rating": 7.6,
+      "releaseDate": "2026-11-04",
+      "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "title": "Godzilla Minus Zero"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "神木隆之介, 上白石萌音, 成田凌",
+      "director": "Makoto Shinkai",
+      "durationMin": 106,
+      "genre": "Animasi",
+      "id": "tmdb-372058",
+      "poster": "https://image.tmdb.org/t/p/w500/yLglTwyFOUZt5fNKm0PWL1PK5gm.jpg",
+      "rating": 8.5,
+      "releaseDate": "2016-12-07",
+      "synopsis": "Dua remaja, seorang anak laki-laki dari kota Tokyo dan seorang gadis dari pedesaan Jepang, secara misterius mulai bertukar tubuh, menjalin hubungan yang membuat mereka saling mencari satu sama lain.",
+      "title": "Kimi no Na wa (Your Name)"
+    },
+    {
+      "ageRating": "17+",
+      "cast": "Nicholas Hoult, Zoë Kravitz, Pete Davidson",
+      "director": "David Leitch",
+      "durationMin": 122,
+      "genre": "Aksi",
+      "id": "tmdb-1437511",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "rating": 6.6,
+      "releaseDate": "2026-11-20",
+      "synopsis": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "title": "How to Rob a Bank"
+    },
+    {
+      "ageRating": "",
+      "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
+      "director": "Cristian Mungiu",
+      "durationMin": 147,
+      "genre": "Drama",
+      "id": "tmdb-1401459",
+      "poster": "https://image.tmdb.org/t/p/w500/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
+      "rating": 7.3,
+      "releaseDate": "2026-11-25",
+      "synopsis": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family's young daughter, Elia, arrives at school covered in bruises.",
+      "title": "Fjord"
+    },
+    {
+      "ageRating": "",
+      "cast": "Abun Sungkar, Callista Arum, Rey Bong",
+      "director": "Fajar Bustomi",
+      "durationMin": 94,
+      "genre": "Petualangan",
+      "id": "tmdb-1732866",
+      "poster": "https://image.tmdb.org/t/p/w500/jIreaa4RpdfLvABR1yjLN5nCD6m.jpg",
+      "rating": 6.5,
+      "releaseDate": "2026-12-03",
+      "synopsis": "For four years, Rangga only dared to greet Andini through a phone screen. Mount Rinjani and its 3,726-meter peak become witnesses to his courage as he finally confesses the sincerity of his feelings. Andini welcomes his love, but behind her smile, doubt lingers. Bintang, the ex-boyfriend who once caused her deepest heartbreak, returns with regret, a changed attitude, and a declaration of love that is just as sincere. Along a climbing trail that tests both body and mind, Andini faces the biggest question of her life: move forward with someone new, or turn back to resolve the unfinished memories of the past?",
+      "title": "3726 MDPL"
+    },
+    {
+      "ageRating": "",
+      "cast": "Davika Hoorne, ธิติยา จิระพรศิลป์, สินจัย เปล่งพานิช",
+      "director": "Banjong Pisanthanakun",
+      "durationMin": 128,
+      "genre": "Kengerian",
+      "id": "tmdb-1480276",
+      "poster": "https://image.tmdb.org/t/p/w500/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
+      "rating": 6.0,
+      "releaseDate": "2026-11-25",
+      "synopsis": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "title": "Inherit"
+    },
+    {
+      "ageRating": "",
+      "cast": "Channing Tatum, Gemma Chan, Mason Reeves",
+      "director": "Beth de Araújo",
+      "durationMin": 120,
+      "genre": "Drama",
+      "id": "tmdb-1299329",
+      "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "rating": 8.6,
+      "releaseDate": "2026-12-09",
+      "synopsis": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to find safety again.",
+      "title": "Josephine"
+    },
+    {
+      "ageRating": "",
+      "cast": "出口夏希, 蒔田彩珠, 七瀬ふうり",
+      "director": "Hirokazu Kore-eda",
+      "durationMin": 100,
+      "genre": "Drama",
+      "id": "tmdb-1591675",
+      "poster": "https://image.tmdb.org/t/p/w500/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+      "rating": 8.3,
+      "releaseDate": "2026-11-18",
+      "synopsis": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "title": "Look Back"
+    },
+    {
+      "ageRating": "",
+      "cast": "横浜流星, 広瀬すず, 松村北斗",
+      "director": "Michito Fujii",
+      "durationMin": 135,
+      "genre": "Drama",
+      "id": "tmdb-1590933",
+      "poster": "https://image.tmdb.org/t/p/w500/nRoVOvMPOEM9GuHu5FKGigbXzVT.jpg",
+      "rating": 8.0,
+      "releaseDate": "2026-11-27",
+      "synopsis": "Kai Aono is a high school student. He transfers to a scenic island in the Seto Inland Sea from Kyoto. There, he meets high school student Akimi Inoue, who was born on the island and lives with her mother. They fall in love with each other, but they are forced to make a choice due to their own fates.",
+      "title": "You, Like a Star"
+    },
+    {
+      "ageRating": "",
+      "cast": "Fumiya Takahashi, 櫻井海音, 高橋恭平",
+      "director": "Yusuke Taki",
+      "durationMin": 128,
+      "genre": "Aksi",
+      "id": "tmdb-1623376",
+      "poster": "https://image.tmdb.org/t/p/w500/8EOuBxH8cqkVFdblOOduNsC0TuU.jpg",
+      "rating": 8.8,
+      "releaseDate": "2026-11-20",
+      "synopsis": "After years of defeat, Japan's Football Union gathers 300 high school players in a ruthless training program to find the world's greatest striker, where failure means permanent exclusion from the national team.",
+      "title": "Blue Lock"
+    },
+    {
+      "ageRating": "",
+      "cast": "최민식, 한소희, 김준한",
+      "director": "Kim Do-young",
+      "durationMin": 132,
+      "genre": "Drama",
+      "id": "tmdb-607833",
+      "poster": "https://image.tmdb.org/t/p/w500/9PX4rGgP1pXRlGcHkxzRsgvll8f.jpg",
+      "rating": 6.1,
+      "releaseDate": "2026-10-30",
+      "synopsis": "Ki-ho, a retiree with 37 years of experience, joins fashion start-up WOO22. A senior intern, he struggles with its digital, unconventional culture. Despite their differences, Ki-ho and Sun-woo, the start-up's young CEO, learn from each other and form an unexpected bond.",
+      "title": "The Intern"
+    },
+    {
+      "ageRating": "SU",
+      "cast": "Axelo Nababan, Vanessa Zee, Rita Matumona",
+      "director": "Bene Dion Rajagukguk",
+      "durationMin": 114,
+      "genre": "Komedi",
+      "id": "tmdb-1590752",
+      "poster": "https://image.tmdb.org/t/p/w500/wsipU0tvTmrSTsBh7pe6r8pk58z.jpg",
+      "rating": 5.6,
+      "releaseDate": "2026-11-26",
+      "synopsis": "Dalam rangka menjadi Caleg sesuai perintah ayahnya, Daniel, pemuda Batak kelahiran Jakarta, terpaksa pulang kampung untuk belajar budaya Batak ditemani Uli, sepupunya yang tinggal di Danau Toba. Masalah muncul ketika Daniel ternyata bukan cuma jatuh cinta pada budaya Batak, tapi juga pada Uli.",
+      "title": "Pulang Kampung"
+    },
+    {
+      "ageRating": "SU",
+      "cast": "Vino G. Bastian, Laudya Cynthia Bella, Donny Damara",
+      "director": "Fajar Bustomi",
+      "durationMin": 116,
+      "genre": "Drama",
+      "id": "tmdb-1103760",
+      "poster": "https://image.tmdb.org/t/p/w500/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg",
+      "rating": 8.7,
+      "releaseDate": "2026-11-19",
+      "synopsis": "Set against the backdrop of West Sumatra, a passionate young rebel clashes with his strict scholar father, prompting a self-funded pilgrimage to Mecca where he discovers his destiny to reform Indonesian Islam and finds the love of his life.",
+      "title": "Hamka: Awal Mula Vol. 3"
+    },
+    {
+      "ageRating": "17+",
+      "cast": "Reza Rahadian, Yunita Siregar, Christine Hakim",
+      "director": "Yosep Anggi Noen",
+      "durationMin": 133,
+      "genre": "Drama",
+      "id": "tmdb-1590723",
+      "poster": "https://image.tmdb.org/t/p/w500/8FqJSSMPaKJzqq2VVxVmdHUozLY.jpg",
+      "rating": 8.0,
+      "releaseDate": "2026-10-29",
+      "synopsis": "Set during the volatile final months of Indonesia's New Order regime, the narrative chronicles a young student activist's perilous commitment to pro-democracy underground movements and his family's subsequent, grueling quest for justice following his forced disappearance.",
+      "title": "Laut Bercerita"
+    },
+    {
+      "ageRating": "17+",
+      "cast": "Ananta Rispo, Rigen Rakelna, Hifdzi Khoir",
+      "director": "Monty Tiwa",
+      "durationMin": 108,
+      "genre": "Komedi",
+      "id": "tmdb-1618188",
+      "poster": "https://image.tmdb.org/t/p/w500/5UmjjDLFpLnhIKDxqeH9KMY7cT6.jpg",
+      "rating": 7.0,
+      "releaseDate": "2026-11-05",
+      "synopsis": "Three best friends are obsessed with becoming firefighters so they can look heroic by putting out fires. However, after failing during their training with the legendary Algojo Api squad, the three find themselves stuck doing seemingly 'trivial' assignments. When they attempt to take a shortcut to join the firefighting team as soon as possible, they instead find themselves caught up in a dangerous mission to rescue children from a criminal syndicate.",
+      "title": "GJLS: Berapi-Api"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "Mawar de Jongh, Ardit Erwandha, Ummi Quary",
+      "director": "Bobby Prasetyo",
+      "durationMin": 107,
+      "genre": "Komedi",
+      "id": "tmdb-1679486",
+      "poster": "https://image.tmdb.org/t/p/w500/j2oxt48zdUPbJdnoiCTCOURIj22.jpg",
+      "rating": 7.3,
+      "releaseDate": "2026-11-19",
+      "synopsis": "Karina is a young woman who always puts others first and finds it difficult to say 'no.' This habit leaves her exhausted and causes her to sacrifice her own dreams.",
+      "title": "People Pleaser: Si Paling Gak Enakan"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "Benidictus Siregar, Teuku Rifnu Wikana, Almanzo Konoralma",
+      "director": "Kuntz Agus",
+      "durationMin": 125,
+      "genre": "Drama",
+      "id": "tmdb-1551036",
+      "poster": "https://image.tmdb.org/t/p/w500/wqfi1Cicqj1Y6sDxQYSaRihw6IJ.jpg",
+      "rating": 7.0,
+      "releaseDate": "2026-11-12",
+      "synopsis": "If today were your last day, what one small thing would you really want to do? For Ale, the answer is simple: enjoy a bowl of his favorite chicken noodles before he truly gives up on life. But when his regular food cart is closed, that situation leads him into a series of unexpected encounters.",
+      "title": "Seporsi Mie Ayam Sebelum Mati"
+    },
+    {
+      "ageRating": "13+",
+      "cast": "조이현, Kim Jae-won, 신승호",
+      "director": "Kim Jung-hoon",
+      "durationMin": 108,
+      "genre": "Misteri",
+      "id": "tmdb-1545057",
+      "poster": "https://image.tmdb.org/t/p/w500/wImwvRmbR28hPNDmaj5W7zvxk0T.jpg",
+      "rating": 0,
+      "releaseDate": "2026-11-06",
+      "synopsis": "Six college students meet at the final interview of a global IT company. Growing closer as they prepare for the group discussion, they dare to dream that all six might get hired — until the day before the interview, when the company announces its verdict: only one will be hired. On the day of the interview, mysterious envelopes arrive, each containing one of their secrets — and suspicion begins to take hold. Who among the six is the liar?",
+      "title": "Final Interview"
+    }
+  ],
+  "pricing": {
+    "cgvDiscount": {
+      "description": "CGV: diskon 30% untuk setiap 2 tiket (contoh: 2 x Rp54.000 = Rp108.000 - 30% = Rp75.600). Tiket tunggal CGV diskon Rp5.000. Untuk 3 tiket: diskon pasangan 30% + Rp5.000 untuk tiket sisanya (contoh: 3 x Rp54.000 = Rp162.000 - Rp32.400 - Rp5.000 = Rp124.600). Harga XXI tidak berubah.",
+      "pairPercent": 30,
+      "singleDiscount": 5000
+    },
+    "xxiDiscount": null
+  },
+  "realSeatChecks": [
+    {
+      "availableCount": 54,
+      "catalogId": "tmdb-1300968",
+      "checkedAt": "09:04 WIB · Minggu, 6 Desember 2026",
+      "cinemaId": "basko-city-mall-xxi",
+      "cinemaName": "Basko City Mall XXI Padang",
+      "filmTitle": "The Hunger Games: Sunrise on the Reaping",
+      "format": "Premiere 2D",
+      "note": "Kursi asli dari TIX ID, dicek langsung lewat peta kursi TIX ID. Jam 16:25 belum pernah dicek, jadi tidak ada data kursi asli untuk jam tersebut.",
+      "price": 150000,
+      "showDate": "2026-12-06",
+      "showTime": "13:30",
+      "tixUrl": "https://app.tix.id/movies/the-hunger-games-sunrise-on-the-reaping-2103011595419467776/2026-12-06",
+      "totalSeats": 60,
+      "unavailableSeats": [
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8"
+      ]
+    }
+  ],
+  "scheduleDates": [
+    "2026-12-06"
+  ],
+  "schedules": [
+    {
+      "cinemaId": "cgv-raya-padang",
+      "fetchedAt": "2026-12-06T02:26:13Z",
+      "movies": [
+        {
+          "catalogId": null,
+          "groups": [
+            {
+              "format": "REGULAR 2D",
+              "price": 54000,
+              "times": [
+                "10:40"
+              ]
+            }
+          ],
+          "title": "BABY SHARK CHRISTMAS SPECIAL: THE SANTA CONTEST"
+        },
+        {
+          "catalogId": "tmdb-1732866",
+          "groups": [
+            {
+              "format": "REGULAR 2D",
+              "price": 54000,
+              "times": [
+                "10:50",
+                "12:50",
+                "13:25",
+                "14:50",
+                "15:30",
+                "16:50",
+                "17:35",
+                "18:50",
+                "19:40",
+                "20:50",
+                "21:45"
+              ]
+            },
+            {
+              "format": "SKY SCREEN 2D",
+              "price": 40000,
+              "times": [
+                "18:30",
+                "20:30"
+              ]
+            }
+          ],
+          "title": "3726 MDPL"
+        },
+        {
+          "catalogId": "tmdb-1103760",
+          "groups": [
+            {
+              "format": "REGULAR 2D",
+              "price": 54000,
+              "times": [
+                "11:05",
+                "21:20"
+              ]
+            }
+          ],
+          "title": "Hamka: Awal Mula (VOL 3)"
+        },
+        {
+          "catalogId": null,
+          "groups": [
+            {
+              "format": "REGULAR 2D",
+              "price": 54000,
+              "times": [
+                "12:00"
+              ]
+            }
+          ],
+          "title": "Hexed"
+        },
+        {
+          "catalogId": "tmdb-1590752",
+          "groups": [
+            {
+              "format": "REGULAR 2D",
+              "price": 54000,
+              "times": [
+                "14:15",
+                "16:35",
+                "19:00"
+              ]
+            }
+          ],
+          "title": "Pulang Kampung"
+        },
+        {
+          "catalogId": "tmdb-372058",
+          "groups": [
+            {
+              "format": "REGULAR 2D",
+              "price": 54000,
+              "times": [
+                "10:30",
+                "12:45",
+                "15:00",
+                "17:15",
+                "19:30"
+              ]
+            }
+          ],
+          "title": "YOUR NAME"
+        }
+      ],
+      "showDate": "2026-12-06",
+      "sourceUrl": "https://jadwalnonton.com/bioskop/di-padang/cgv-raya-padang-padang.html"
+    },
+    {
+      "cinemaId": "basko-city-mall-xxi",
+      "fetchedAt": "2026-12-06T02:25:59Z",
+      "movies": [
+        {
+          "catalogId": "tmdb-1732866",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 65000,
+              "times": [
+                "12:20",
+                "13:20",
+                "14:15",
+                "15:15",
+                "16:10",
+                "16:40",
+                "17:10",
+                "18:05",
+                "19:05",
+                "20:00",
+                "21:00"
+              ]
+            }
+          ],
+          "title": "3726 MDPL"
+        },
+        {
+          "catalogId": null,
+          "groups": [
+            {
+              "format": "Premiere 2D",
+              "price": 150000,
+              "times": [
+                "19:20"
+              ]
+            }
+          ],
+          "title": "RAMAYANA - DIRECTOR'S CUT"
+        },
+        {
+          "catalogId": "tmdb-1103760",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 65000,
+              "times": [
+                "12:10",
+                "14:25",
+                "18:35",
+                "20:50"
+              ]
+            }
+          ],
+          "title": "Hamka: Awal Mula (VOL 3)"
+        },
+        {
+          "catalogId": "tmdb-1590752",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 65000,
+              "times": [
+                "12:05",
+                "14:20",
+                "16:35",
+                "18:50",
+                "21:05"
+              ]
+            }
+          ],
+          "title": "Pulang Kampung"
+        },
+        {
+          "catalogId": "tmdb-1300968",
+          "groups": [
+            {
+              "format": "Premiere 2D",
+              "price": 150000,
+              "times": [
+                "13:30",
+                "16:25"
+              ]
+            }
+          ],
+          "title": "The Hunger Games: Sunrise on the Reaping"
+        }
+      ],
+      "showDate": "2026-12-06",
+      "sourceUrl": "https://jadwalnonton.com/bioskop/di-padang/basko-city-mall-xxi.html"
+    },
+    {
+      "cinemaId": "plaza-andalas-xxi",
+      "fetchedAt": "2026-12-06T02:26:57Z",
+      "movies": [
+        {
+          "catalogId": "tmdb-1732866",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 55000,
+              "times": [
+                "12:20",
+                "12:50",
+                "13:20",
+                "14:15",
+                "14:45",
+                "15:15",
+                "16:10",
+                "16:40",
+                "17:10",
+                "18:05",
+                "18:35",
+                "19:05",
+                "20:00",
+                "20:30",
+                "21:00"
+              ]
+            }
+          ],
+          "title": "3726 MDPL"
+        },
+        {
+          "catalogId": "tmdb-1103760",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 55000,
+              "times": [
+                "11:55",
+                "14:10",
+                "16:25",
+                "18:40",
+                "20:55"
+              ]
+            }
+          ],
+          "title": "Hamka: Awal Mula (VOL 3)"
+        },
+        {
+          "catalogId": "tmdb-1590752",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 55000,
+              "times": [
+                "12:05",
+                "14:20",
+                "16:35",
+                "18:20",
+                "18:50",
+                "20:35",
+                "21:05"
+              ]
+            }
+          ],
+          "title": "Pulang Kampung"
+        },
+        {
+          "catalogId": null,
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 55000,
+              "times": [
+                "12:35",
+                "14:30",
+                "16:25"
+              ]
+            }
+          ],
+          "title": "Hajatan Setan"
+        }
+      ],
+      "showDate": "2026-12-06",
+      "sourceUrl": "https://jadwalnonton.com/bioskop/di-padang/plaza-andalas-xxi-padang.html"
+    },
+    {
+      "cinemaId": "transmart-padang-xxi",
+      "fetchedAt": "2026-12-06T02:26:57Z",
+      "movies": [
+        {
+          "catalogId": "tmdb-1732866",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 65000,
+              "times": [
+                "12:00",
+                "12:30",
+                "13:30",
+                "13:55",
+                "14:25",
+                "15:25",
+                "15:50",
+                "16:20",
+                "17:20",
+                "17:45",
+                "18:15",
+                "19:15",
+                "19:40",
+                "20:10",
+                "21:10"
+              ]
+            }
+          ],
+          "title": "3726 MDPL"
+        },
+        {
+          "catalogId": "tmdb-1103760",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 65000,
+              "times": [
+                "12:05",
+                "14:20",
+                "16:35",
+                "18:50",
+                "21:05"
+              ]
+            }
+          ],
+          "title": "Hamka: Awal Mula (VOL 3)"
+        },
+        {
+          "catalogId": null,
+          "groups": [
+            {
+              "format": "Premiere 2D",
+              "price": 150000,
+              "times": [
+                "12:45",
+                "17:45"
+              ]
+            }
+          ],
+          "title": "Hexed"
+        },
+        {
+          "catalogId": "tmdb-1590752",
+          "groups": [
+            {
+              "format": "Reguler 2D",
+              "price": 65000,
+              "times": [
+                "12:15",
+                "14:30",
+                "16:45",
+                "19:00",
+                "21:15"
+              ]
+            }
+          ],
+          "title": "Pulang Kampung"
+        },
+        {
+          "catalogId": "tmdb-1381071",
+          "groups": [
+            {
+              "format": "Premiere 2D",
+              "price": 150000,
+              "times": [
+                "14:50",
+                "19:50"
+              ]
+            }
+          ],
+          "title": "Godzilla Minus Zero"
+        }
+      ],
+      "showDate": "2026-12-06",
+      "sourceUrl": "https://jadwalnonton.com/bioskop/di-padang/transmart-padang-xxi-padang.html"
+    }
+  ],
+  "site": {
+    "catalogSource": "TMDB (The Movie Database) — katalog film sedang tayang di Indonesia, diambil 2026-12-06 00:13 UTC",
+    "domain": "jadwalbioskop.aanjutawan.pro",
+    "githubRepo": "https://github.com/aanjutawan05/jadwal-bioskop",
+    "name": "aanjutawan tiket",
+    "scheduleFetchedAt": "2026-12-06 09:26 WIB",
+    "scheduleSource": "jadwalnonton.com",
+    "scheduleSourceNote": "Jadwal diambil dari jadwalnonton.com dan di-cache pada 6 Desember 2026. Harga dan jam tayang dapat berubah sewaktu-waktu — cek ulang di loket / situs resmi sebelum berangkat.",
+    "snapshotDate": "2026-12-06",
+    "tagline": "Pesan tiket bioskop CGV & Cinema XXI",
+    "version": "static-1.0"
+  },
+  "whatsappAdmin": "6285159809665",
+  "whatsappNote": "Isi nomor WhatsApp admin (format internasional tanpa +, contoh: 6281234567890) pada kolom whatsappAdmin di file ini. Selama kosong, tombol WhatsApp menampilkan ringkasan pesanan untuk disalin manual."
+}
