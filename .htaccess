@@ -1,0 +1,15 @@
+# aanjutawan tiket — header cache
+# index.html: selalu cek ulang ke server, supaya parameter versi terbaru
+# (?v=1.2 dst.) langsung dipakai dan browser tidak menyajikan file lama.
+# File .js/.css/.json: cache 1 jam — URL berversi (?v=...) selalu dianggap
+# file baru oleh browser, jadi update tetap langsung terlihat.
+# Aturan ini hanya aktif kalau mod_headers tersedia; kalau tidak, file
+# .htaccess ini tidak berpengaruh apa-apa (tidak error).
+<IfModule mod_headers.c>
+  <Files "index.html">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </Files>
+  <FilesMatch "\.(js|css|json)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>

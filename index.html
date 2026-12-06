@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>aanjutawan tiket — Pesan Tiket Bioskop CGV &amp; Cinema XXI</title>
 <meta name="description" content="Pesan tiket bioskop CGV dan Cinema XXI di seluruh Indonesia. Jadwal dari jadwalnonton.com.">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=1.2">
 </head>
 <body>
 <header class="topbar">
@@ -25,7 +25,7 @@
   <div id="cityPicker" class="city-picker" hidden>
     <label for="citySelect">Pilih kota</label>
     <select id="citySelect"></select>
-    <p class="hint">Versi statis ini memuat jadwal nyata tanggal 6 Des 2026 untuk kota Padang. Kota lain: jadwal terbaru ada di <a href="https://jadwalnonton.com" target="_blank" rel="noopener">jadwalnonton.com</a>.</p>
+    <p class="hint">Situs ini memuat jadwal nyata untuk kota Padang. Kota lain: jadwal terbaru ada di <a href="https://jadwalnonton.com" target="_blank" rel="noopener">jadwalnonton.com</a>.</p>
   </div>
 </header>
 
@@ -67,8 +67,8 @@
 
   <footer class="site-footer">
     <p><strong>aanjutawan tiket</strong> — pesan tiket bioskop CGV &amp; Cinema XXI.</p>
-    <p>Jadwal: <a href="https://jadwalnonton.com" target="_blank" rel="noopener">jadwalnonton.com</a> (diambil 6 Des 2026, 09:26 WIB). Harga dan jam tayang dapat berubah — cek ulang di loket / situs resmi sebelum berangkat.</p>
-    <p>Poster film: TMDB. Tidak perlu login untuk memesan. Versi statis 1.0 — pesanan tersimpan di browser Anda (localStorage).</p>
+    <p>Jadwal: <a href="https://jadwalnonton.com" target="_blank" rel="noopener">jadwalnonton.com</a> <span id="footerSchedule">(snapshot 6 Des 2026, 09:26 WIB)</span>. Harga dan jam tayang dapat berubah — cek ulang di loket / situs resmi sebelum berangkat.</p>
+    <p>Poster film: TMDB. Tidak perlu login untuk memesan. Versi statis 1.2 — kursi diisi manual (diinginkan + cadangan), cek kursi asli di TIX ID, jadwal diperbarui otomatis saat halaman dibuka.</p>
   </footer>
 </main>
 
@@ -89,6 +89,6 @@
   <button id="ctaBtn" class="cta-btn" type="button">Lanjut · <span id="ctaPrice">Rp0</span></button>
 </div>
 
-<script src="app.js"></script>
+<script src="app.js?v=1.2"></script>
 </body>
 </html>

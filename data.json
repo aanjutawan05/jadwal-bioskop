@@ -391,31 +391,7 @@
     },
     "xxiDiscount": null
   },
-  "realSeatChecks": [
-    {
-      "availableCount": 54,
-      "catalogId": "tmdb-1300968",
-      "checkedAt": "09:04 WIB · Minggu, 6 Desember 2026",
-      "cinemaId": "basko-city-mall-xxi",
-      "cinemaName": "Basko City Mall XXI Padang",
-      "filmTitle": "The Hunger Games: Sunrise on the Reaping",
-      "format": "Premiere 2D",
-      "note": "Kursi asli dari TIX ID, dicek langsung lewat peta kursi TIX ID. Jam 16:25 belum pernah dicek, jadi tidak ada data kursi asli untuk jam tersebut.",
-      "price": 150000,
-      "showDate": "2026-12-06",
-      "showTime": "13:30",
-      "tixUrl": "https://app.tix.id/movies/the-hunger-games-sunrise-on-the-reaping-2103011595419467776/2026-12-06",
-      "totalSeats": 60,
-      "unavailableSeats": [
-        "B3",
-        "B4",
-        "B5",
-        "B6",
-        "B7",
-        "B8"
-      ]
-    }
-  ],
+  "realSeatChecks": [],
   "scheduleDates": [
     "2026-12-06"
   ],
@@ -816,8 +792,9 @@
     "scheduleSourceNote": "Jadwal diambil dari jadwalnonton.com dan di-cache pada 6 Desember 2026. Harga dan jam tayang dapat berubah sewaktu-waktu — cek ulang di loket / situs resmi sebelum berangkat.",
     "snapshotDate": "2026-12-06",
     "tagline": "Pesan tiket bioskop CGV & Cinema XXI",
-    "version": "static-1.0"
+    "version": "static-1.2",
+    "tixUrl": "https://app.tix.id"
   },
   "whatsappAdmin": "6285159809665",
-  "whatsappNote": "Isi nomor WhatsApp admin (format internasional tanpa +, contoh: 6281234567890) pada kolom whatsappAdmin di file ini. Selama kosong, tombol WhatsApp menampilkan ringkasan pesanan untuk disalin manual."
+  "whatsappNote": "Nomor WhatsApp admin sudah terisi (6285159809665). Tombol WhatsApp di e-ticket membuka wa.me/6285159809665 dengan ringkasan pesanan, termasuk kursi yang diinginkan dan kursi cadangan."
 }

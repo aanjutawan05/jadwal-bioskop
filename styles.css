@@ -65,6 +65,7 @@ h2{font-size:18px;margin:0}
 .poster-card{flex:0 0 132px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:left;padding:0}
 .poster-card img{width:100%;aspect-ratio:2/3;object-fit:cover;background:#dbe4f0}
 .poster-card .p-title{font-size:13px;font-weight:700;line-height:1.25;padding:8px 9px 2px;min-height:40px}
+.poster-card .p-custom{display:inline-block;background:#fff3cd;color:#7a5b00;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:800;margin:2px 9px}
 .poster-card .p-meta{font-size:12px;color:var(--muted);padding:0 9px 9px}
 .source-note{font-size:12px;color:var(--muted);margin:6px 0 0}
 
@@ -88,12 +89,10 @@ h2{font-size:18px;margin:0}
 .film-detail p{font-size:14px;line-height:1.55;margin:6px 0}
 .film-detail .fd-meta{font-size:13px;color:var(--muted)}
 
-/* Real seat panel */
+/* Real seat link (generic — no cinema-specific seat counts) */
 .real-panel{border:2px solid var(--blue);border-radius:14px;padding:14px;margin-top:14px;background:#f0f7ff}
 .real-panel h4{margin:0 0 4px;font-size:15px;color:var(--navy)}
 .real-panel p{font-size:13px;margin:4px 0;line-height:1.5}
-.real-panel .big{font-size:22px;font-weight:800;color:var(--navy)}
-.real-panel .taken-list{font-weight:700}
 .tix-btn{display:inline-block;margin-top:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:10px;font-size:14px}
 .real-note{font-size:13px;color:var(--amber);background:#fff8e1;border:1px solid #f2d98c;border-radius:10px;padding:10px 12px;margin-top:12px}
 
@@ -106,22 +105,10 @@ h2{font-size:18px;margin:0}
 .steps{display:flex;gap:6px;margin:0 0 16px}
 .step{flex:1;text-align:center;font-size:11px;color:var(--muted);border-top:3px solid var(--line);padding-top:6px}
 .step.on{color:var(--blue-dark);border-color:var(--blue);font-weight:700}
-.seat-screen{text-align:center;font-size:12px;color:var(--muted);letter-spacing:.25em;margin:6px 0 12px}
-.seat-screen::after{content:"";display:block;height:5px;background:linear-gradient(90deg,transparent,#9db6d6,transparent);border-radius:4px;margin-top:6px}
-.seat-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;max-width:420px;margin:0 auto}
-.seat{aspect-ratio:1;border-radius:8px;border:1px solid #c4d2e8;background:#eef3fb;font-size:12px;font-weight:700;color:var(--navy)}
-.seat.selected{background:var(--blue);border-color:var(--blue);color:#fff}
-.seat.taken{background:#d7dee9;border-color:#c3ccd9;color:#8b98ad;text-decoration:line-through;cursor:not-allowed}
-.seat.real-taken{background:#fde8e8;border-color:#f0b4b4;color:#a33;cursor:not-allowed}
-.legend{display:flex;gap:14px;justify-content:center;font-size:12px;color:var(--muted);margin:12px 0 4px;flex-wrap:wrap}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
-.lg-free{background:#eef3fb;border:1px solid #c4d2e8}
-.lg-sel{background:var(--blue)}
-.lg-taken{background:#d7dee9}
-.lg-real{background:#fde8e8;border:1px solid #f0b4b4}
 .field{margin-bottom:12px}
 .field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
 .field input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:15px}
+.field .hint{font-size:12px;color:var(--muted);margin:6px 0 0;line-height:1.5}
 .price-box{background:#f6f8fc;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.7;margin:12px 0}
 .price-box .total{font-size:17px;font-weight:800}
 .price-box .disc{color:var(--green);font-weight:700}
